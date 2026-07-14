@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background: #efe9de;
+  color: #2a2420;
+}
+
+.dashed {
+  border: 2px dashed #a9814a;
+}
+
+.rack-line {
+  height: 2px;
+  background: #a9814a;
+  opacity: 0.5;
+  border-radius: 2px;
+}
+
+input[type='range'] {
+  accent-color: #6e2a3d;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
